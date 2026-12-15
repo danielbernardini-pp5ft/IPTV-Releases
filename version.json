@@ -1,10 +1,10 @@
 {
   "version": "2.2",
   "versionCode": 13,
-  "url": "https://github.com/danielbernardini-pp5ft/IPTV-Releases/releases/download/v2.2/iptv-2.2.apk",
+  "url": "https://pousadavirtual.com.br/iptv/downloads/iptv-2.2.apk",
   "size": 78358,
   "sha256": "58e7614c19ccdc26cca432c9b233653526fb57c2f6464da9c95107e35ac5388b",
   "minSdk": 19,
-  "changelog": "Servidor de producao https://pousadavirtual.com.br/iptv/ e atualizacao pelo GitHub Releases.",
+  "changelog": "Servidor de producao https://pousadavirtual.com.br/iptv/ e atualizacao automatica pelo proprio servidor.",
   "published": "2026-12-15T13:10:55-03:00"
 }
