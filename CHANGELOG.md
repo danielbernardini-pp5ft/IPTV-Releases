@@ -1,6 +1,9 @@
 # Versoes publicadas
 
-## 2.1 (12)
-- Endereco de producao `https://iptv.pousadavirtual.com.br/`.
+## 2.2 (13)
+- Servidor de producao `https://pousadavirtual.com.br/iptv/`.
 - Atualizacao remota pelo `version.json` deste repositorio (fallback no servidor).
 - Mesma assinatura das versoes anteriores (atualizacao preserva os dados).
+
+## 2.1 (12)
+- Substituida pela 2.2. Nao usar: apontava para um subdominio sem DNS ativo.
