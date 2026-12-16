@@ -1,5 +1,10 @@
 # Versoes publicadas
 
+## 2.4.1 (16)
+- Corrige o painel local durante importacoes longas (leitura continua
+  respondendo) e trata erros internos com resposta 500.
+- APK: `https://pousadavirtual.com.br/iptv/downloads/iptv-2.4.1.apk`.
+
 ## 2.4 (15)
 - Painel de listas na rede local dentro do app, rodando na TV:
   `http://<ip-da-TV>:8080/` (porta 8080 a 8090).
