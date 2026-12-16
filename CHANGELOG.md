@@ -1,5 +1,13 @@
 # Versoes publicadas
 
+## 2.4 (15)
+- Painel de listas na rede local dentro do app, rodando na TV:
+  `http://<ip-da-TV>:8080/` (porta 8080 a 8090).
+- Removida a sincronizacao com painel externo; o painel e a API foram
+  removidos da hospedagem (mantidos `version.json` e APKs).
+- APK: `https://pousadavirtual.com.br/iptv/downloads/iptv-2.4.apk`.
+- Mesma assinatura das versoes anteriores (atualizacao preserva os dados).
+
 ## 2.3 (14)
 - Classificacao de listas sem pais nos grupos: canais e grupos brasileiros
   entram em Brasil; grupos "Canais | ..." ficam em Televisao ao vivo; filmes e

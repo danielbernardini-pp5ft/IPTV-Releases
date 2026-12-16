@@ -1,10 +1,10 @@
 {
-  "version": "2.3",
-  "versionCode": 14,
-  "url": "https://pousadavirtual.com.br/iptv/downloads/iptv-2.3.apk",
-  "size": 78358,
-  "sha256": "86d14e49869d6892cef8b1b0fb438fd17997d62f75e01566a0d0e39fcc064992",
+  "version": "2.4",
+  "versionCode": 15,
+  "url": "https://pousadavirtual.com.br/iptv/downloads/iptv-2.4.apk",
+  "size": 82454,
+  "sha256": "e0469c6a5456f78bb4727794b4f463b2dc490c03350168b62072aa91afd9b1f1",
   "minSdk": 19,
-  "changelog": "Classificacao de listas sem pais nos grupos: canais e grupos brasileiros entram em Brasil; canais ficam em Televisao ao vivo; filmes e series fora dos grupos Filmes/Series ficam em Filmes.",
-  "published": "2026-12-16T20:00:28-03:00"
+  "changelog": "Painel de listas na rede local dentro do app, rodando na TV (http://IP-da-TV:8080/); removido o painel externo e a sincronizacao por listas.json.",
+  "published": "2026-12-16T20:15:13-03:00"
 }
