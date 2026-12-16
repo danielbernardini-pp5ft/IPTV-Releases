@@ -1,5 +1,13 @@
 # Versoes publicadas
 
+## 2.3 (14)
+- Classificacao de listas sem pais nos grupos: canais e grupos brasileiros
+  entram em Brasil; grupos "Canais | ..." ficam em Televisao ao vivo; filmes e
+  series fora dos grupos Filmes/Series ficam em Filmes (documentarios, shows,
+  eventos gravados...).
+- APK: `https://pousadavirtual.com.br/iptv/downloads/iptv-2.3.apk`.
+- Mesma assinatura das versoes anteriores (atualizacao preserva os dados).
+
 ## 2.2 (13)
 - Servidor de producao `https://pousadavirtual.com.br/iptv/`.
 - Atualizacao remota pelo `version.json` deste repositorio (fallback no servidor).
