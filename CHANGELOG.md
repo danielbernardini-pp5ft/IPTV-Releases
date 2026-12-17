@@ -1,5 +1,10 @@
 # Versoes publicadas
 
+## 2.4.5 (20)
+- Canais ao vivo que param depois de alguns segundos: o app reconecta
+  sozinho quando o provedor fecha a conexao; o leitor nao repete o nome.
+- APK: `https://pousadavirtual.com.br/iptv/downloads/iptv-2.4.5.apk`.
+
 ## 2.4.4 (19)
 - Corrige a notificacao do painel local: o leitor de telas nao fala mais o
   endereco a cada minuto; avisa so ao iniciar ou quando o endereco muda.

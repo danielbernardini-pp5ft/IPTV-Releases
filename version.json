@@ -1,10 +1,10 @@
 {
-  "version": "2.4.4",
-  "versionCode": 19,
-  "url": "https://pousadavirtual.com.br/iptv/downloads/iptv-2.4.4.apk",
+  "version": "2.4.5",
+  "versionCode": 20,
+  "url": "https://pousadavirtual.com.br/iptv/downloads/iptv-2.4.5.apk",
   "size": 82454,
-  "sha256": "b91b91cf3e1417ae1942d5b56b78a07a7605e9959edd6e2ae9f69f6a95588b35",
+  "sha256": "cfb18efb3a120380010383232f8e5ff50c481c8599654f9c0d699b43425190a4",
   "minSdk": 19,
-  "changelog": "Corrige a notificacao do painel local: ela era recriada a cada minuto e fazia o leitor de telas falar o endereco sem parar. Agora o leitor so avisa o endereco quando o servico inicia ou quando o endereco muda.",
-  "published": "2026-12-16T21:55:10-03:00"
+  "changelog": "Canais ao vivo que param depois de alguns segundos: quando o provedor fecha a conexao, o app agora reconecta sozinho (sem mostrar 'Fim do video') e nao repete o nome do canal no leitor. Filmes e series continuam mostrando o fim normalmente.",
+  "published": "2026-12-16T22:11:31-03:00"
 }
