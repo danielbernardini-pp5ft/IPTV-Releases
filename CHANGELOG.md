@@ -1,5 +1,16 @@
 # Versoes publicadas
 
+## 2.5.6 (29)
+- Canais ao vivo que travavam (ex.: BR | NATIONAL GEOGRAPHIC): o relay entrega
+  o buffer ao player com 4 s de folga, cobrindo as quedas e reconexoes do
+  provedor sem pausar o video; se o tempo do stream saltar, a referencia e
+  refeita e o canal nao e freado.
+- Quando o audio do canal nao e em portugues (idioma declarado no proprio
+  stream, ex.: espanhol), o app avisa "Audio em espanhol." ao iniciar.
+- Paises: ESPANA, UK, REP. DOMINICANA e grupos USA passam a ser classificados
+  no pais certo.
+- APK: `https://pousadavirtual.com.br/iptv/downloads/iptv-2.5.6.apk`.
+
 ## 2.5.5 (28)
 - Corrige a tela azul com som: o limite de ritmo no envio ao player deixava o
   cache do player baixo e o video pulava/limpava a imagem; o relay volta a

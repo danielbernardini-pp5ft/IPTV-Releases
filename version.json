@@ -1,10 +1,10 @@
 {
-  "version": "2.5.5",
-  "versionCode": 28,
-  "url": "https://pousadavirtual.com.br/iptv/downloads/iptv-2.5.5.apk",
+  "version": "2.5.6",
+  "versionCode": 29,
+  "url": "https://pousadavirtual.com.br/iptv/downloads/iptv-2.5.6.apk",
   "size": 94742,
-  "sha256": "e4c7742177d705b7da070654c9f810cc25009c6fa1c9c413822b9d856bbbe398",
+  "sha256": "e9bfa39dfc0052b54602b243d7b61dbf7b4dd299c2d0386b5972fa302a997a7c",
   "minSdk": 19,
-  "changelog": "Corrige a tela azul com som: o limite de ritmo colocado no relay na 2.5.4 deixava o cache do player baixo e o video pulava/limpava a imagem; o relay volta a entregar o buffer ao player como antes. Mantem: o relay nao descarta mais os quadros com B-frames, descarta so o trecho que o provedor reentrega na reconexao e emenda saltos de tempo reescrevendo PTS e PCR.",
-  "published": "2026-12-17T16:05:32-03:00"
+  "changelog": "Canal ao vivo que travava (ex.: BR | NATIONAL GEOGRAPHIC): o relay volta a limitar o ritmo do envio ao player, agora com 4 s de folga, cobrindo as quedas e reconexoes do provedor sem pausar o video; se o tempo do stream saltar, a referencia e refeita e o canal nao e freado. Se o audio do canal nao for em portugues (idioma declarado no proprio stream, ex.: espanhol), o app avisa 'Audio em espanhol.' ao iniciar. Paises: grupos ESPANA, UK, REP. DOMINICANA e grupos USA passam a ser classificados no pais certo.",
+  "published": "2026-12-17T18:26:14-03:00"
 }
