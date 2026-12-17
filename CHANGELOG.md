@@ -1,11 +1,16 @@
 # Versoes publicadas
 
+## 2.5.5 (28)
+- Corrige a tela azul com som: o limite de ritmo no envio ao player deixava o
+  cache do player baixo e o video pulava/limpava a imagem; o relay volta a
+  entregar o buffer ao player como antes.
+- APK: `https://pousadavirtual.com.br/iptv/downloads/iptv-2.5.5.apk`.
+
 ## 2.5.4 (27)
 - Canais ao vivo que davam pausas: o relay nao descarta mais os quadros de video
   com B-frames; descarta so o trecho que o provedor reentrega na reconexao e
   emenda saltos de tempo (PTS/DTS/PCR reescritos).
-- O relay entrega ao player no ritmo real para o buffer de 16 MB acumular e
-  cobrir as quedas da fonte.
+- (o limite de ritmo no envio ao player foi removido na 2.5.5)
 - APK: `https://pousadavirtual.com.br/iptv/downloads/iptv-2.5.4.apk`.
 
 ## 2.5.3 (26)
