@@ -1,5 +1,10 @@
 # Versoes publicadas
 
+## 2.4.4 (19)
+- Corrige a notificacao do painel local: o leitor de telas nao fala mais o
+  endereco a cada minuto; avisa so ao iniciar ou quando o endereco muda.
+- APK: `https://pousadavirtual.com.br/iptv/downloads/iptv-2.4.4.apk`.
+
 ## 2.4.3 (18)
 - Canais em "Canais | ..." e filmes em "Filmes | Nacionais" ficam Brasil
   mesmo quando a lista ja tem outros itens com pais; marcacao de titulos
