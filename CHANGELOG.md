@@ -1,5 +1,10 @@
 # Versoes publicadas
 
+## 2.4.6 (21)
+- Favoritos: no player, Menu adiciona/remove o canal com aviso falado; na
+  lista, Menu abre a acao certa; tela inicial fala a quantidade de favoritos.
+- APK: `https://pousadavirtual.com.br/iptv/downloads/iptv-2.4.6.apk`.
+
 ## 2.4.5 (20)
 - Canais ao vivo que param depois de alguns segundos: o app reconecta
   sozinho quando o provedor fecha a conexao; o leitor nao repete o nome.

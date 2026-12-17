@@ -1,10 +1,10 @@
 {
-  "version": "2.4.5",
-  "versionCode": 20,
-  "url": "https://pousadavirtual.com.br/iptv/downloads/iptv-2.4.5.apk",
+  "version": "2.4.6",
+  "versionCode": 21,
+  "url": "https://pousadavirtual.com.br/iptv/downloads/iptv-2.4.6.apk",
   "size": 82454,
-  "sha256": "cfb18efb3a120380010383232f8e5ff50c481c8599654f9c0d699b43425190a4",
+  "sha256": "f2b7e885326e31ec6b15d982473a3d75660eaf170800e960ed5da0c981403fda",
   "minSdk": 19,
-  "changelog": "Canais ao vivo que param depois de alguns segundos: quando o provedor fecha a conexao, o app agora reconecta sozinho (sem mostrar 'Fim do video') e nao repete o nome do canal no leitor. Filmes e series continuam mostrando o fim normalmente.",
-  "published": "2026-12-16T22:11:31-03:00"
+  "changelog": "Favoritos: durante a reproducao, a tecla Menu adiciona ou remove o canal dos favoritos e o leitor avisa; a tecla Info ou zero mostra a ajuda dos controles. Na lista de canais, Menu abre a acao certa de favoritos. A tela inicial mostra quantos favoritos existem e a lista de favoritos atualiza na hora.",
+  "published": "2026-12-16T22:18:42-03:00"
 }
