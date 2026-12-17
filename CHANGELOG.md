@@ -1,5 +1,12 @@
 # Versoes publicadas
 
+## 2.5.1 (24)
+- Fala a cada troca: o leitor de telas diz so o nome do canal, uma vez.
+- Canais ao vivo: buffer em arquivo (menos memoria) e corte limpo dos pacotes
+  na reconexao; audio invalido e descartado para o player nao travar.
+- Player: prefere a faixa de audio em portugues quando ha mais de uma.
+- APK: `https://pousadavirtual.com.br/iptv/downloads/iptv-2.5.1.apk`.
+
 ## 2.5.0 (23)
 - Canais ao vivo sem pausas: relay local com buffer em memoria e reconexao
   invisivel quando o provedor encerra a conexao.

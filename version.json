@@ -1,10 +1,10 @@
 {
-  "version": "2.5.0",
-  "versionCode": 23,
-  "url": "https://pousadavirtual.com.br/iptv/downloads/iptv-2.5.0.apk",
-  "size": 86550,
-  "sha256": "d1f114a1848bebfb378d61d6f815f0be809112f3a136a34a34cb8c95872ffaf0",
+  "version": "2.5.1",
+  "versionCode": 24,
+  "url": "https://pousadavirtual.com.br/iptv/downloads/iptv-2.5.1.apk",
+  "size": 90646,
+  "sha256": "e2e7bc56709ea5edcc4d3bfddd4283213eae827a46d2e3f863f25eafd41f56d6",
   "minSdk": 19,
-  "changelog": "Canais ao vivo sem pausas: buffer local de alguns segundos e reconexao por tras quando o provedor encerra a conexao. Player: tecla 1 escolhe a faixa de audio e o idioma quando disponivel; tecla 2 tenta audio descricao; tecla Info ou zero mostra a ajuda. Limite: arquivos MKV nao informam faixas de audio no Android 4.4.",
-  "published": "2026-12-16T22:39:37-03:00"
+  "changelog": "Fala a cada troca: o leitor diz so o nome do canal, uma vez. Canais ao vivo: buffer local em arquivo e reconexao por tras quando o provedor encerra a conexao, descartando audio invalido que travava o player. Player: tecla 1 escolhe a faixa de audio e o idioma quando disponivel; tecla 2 tenta audio descricao; tecla Info ou zero mostra a ajuda. Limite: arquivos MKV nao informam faixas de audio no Android 4.4.",
+  "published": "2026-12-17T00:00:58-03:00"
 }
