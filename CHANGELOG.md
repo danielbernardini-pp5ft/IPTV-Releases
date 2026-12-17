@@ -1,5 +1,10 @@
 # Versoes publicadas
 
+## 2.5.2 (25)
+- Setas esquerda/direita: esquerda volta um nivel, direita avanca um nivel; em
+  sub-menu, esquerda ou direita fecham o sub-menu. As setas nao mudam mais o volume.
+- APK: `https://pousadavirtual.com.br/iptv/downloads/iptv-2.5.2.apk`.
+
 ## 2.5.1 (24)
 - Fala a cada troca: o leitor de telas diz so o nome do canal, uma vez.
 - Canais ao vivo: buffer em arquivo (menos memoria) e corte limpo dos pacotes
