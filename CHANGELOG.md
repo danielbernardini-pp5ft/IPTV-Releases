@@ -1,5 +1,11 @@
 # Versoes publicadas
 
+## 2.5.3 (26)
+- Canais ao vivo que repetiam trechos de 5 a 10 segundos: o relay descarta o
+  bloco repetido que o provedor reenvia na reconexao (video por tempo dos
+  quadros, audio pelo conteudo) e entrega so o trecho novo.
+- APK: `https://pousadavirtual.com.br/iptv/downloads/iptv-2.5.3.apk`.
+
 ## 2.5.2 (25)
 - Setas esquerda/direita: esquerda volta um nivel, direita avanca um nivel; em
   sub-menu, esquerda ou direita fecham o sub-menu. As setas nao mudam mais o volume.

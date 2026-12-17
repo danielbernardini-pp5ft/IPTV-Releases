@@ -1,10 +1,10 @@
 {
-  "version": "2.5.2",
-  "versionCode": 25,
-  "url": "https://pousadavirtual.com.br/iptv/downloads/iptv-2.5.2.apk",
+  "version": "2.5.3",
+  "versionCode": 26,
+  "url": "https://pousadavirtual.com.br/iptv/downloads/iptv-2.5.3.apk",
   "size": 90646,
-  "sha256": "0f818dd063d9f9864a8db12aa09a73eaceb9b40f1519a45080ad545293633a80",
+  "sha256": "29e5ff9c5caa744d11f864003e531254d7a1fbf99aa2c73a8748b9bf6e73eac9",
   "minSdk": 19,
-  "changelog": "Setas esquerda/direita: esquerda volta um nivel, direita avanca um nivel; em sub-menu, esquerda ou direita fecham o sub-menu. As setas nao mudam mais o volume. Fala a cada troca: o leitor diz so o nome do canal, uma vez. Canais ao vivo com buffer local em arquivo e reconexao por tras. Player: tecla 1 escolhe a faixa de audio e o idioma; tecla 2 tenta audio descricao; tecla Info ou zero mostra a ajuda.",
-  "published": "2026-12-17T00:12:42-03:00"
+  "changelog": "Corrige a repeticao de trechos de 5 a 10 segundos nos canais ao vivo: o relay descarta o bloco repetido que o provedor reenvia na reconexao (video pelo tempo dos quadros, audio pelo conteudo). Buffer local em arquivo de 16 MB. Setas esquerda/direita: esquerda volta um nivel, direita avanca um nivel; em sub-menu fecham o sub-menu. Fala a cada troca: so o nome do canal. Player: tecla 1 escolhe faixa de audio e idioma; tecla 2 tenta audio descricao; tecla Info ou zero mostra a ajuda.",
+  "published": "2026-12-17T00:44:31-03:00"
 }
