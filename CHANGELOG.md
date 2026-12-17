@@ -1,5 +1,11 @@
 # Versoes publicadas
 
+## 2.4.3 (18)
+- Canais em "Canais | ..." e filmes em "Filmes | Nacionais" ficam Brasil
+  mesmo quando a lista ja tem outros itens com pais; marcacao de titulos
+  brasileiros rapida; indice de series tambem em bancos atualizados.
+- APK: `https://pousadavirtual.com.br/iptv/downloads/iptv-2.4.3.apk`.
+
 ## 2.4.1 (16)
 - Corrige o painel local durante importacoes longas (leitura continua
   respondendo) e trata erros internos com resposta 500.

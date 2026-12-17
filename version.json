@@ -1,10 +1,10 @@
 {
-  "version": "2.4.1",
-  "versionCode": 16,
-  "url": "https://pousadavirtual.com.br/iptv/downloads/iptv-2.4.1.apk",
+  "version": "2.4.3",
+  "versionCode": 18,
+  "url": "https://pousadavirtual.com.br/iptv/downloads/iptv-2.4.3.apk",
   "size": 82454,
-  "sha256": "9a2f7afd6ca903e60ef51f03dfc4ae5d14142b1dfefdd344d88099760fc0301f",
+  "sha256": "fa4c8e086a4f20f7d116be97384c5f4276d228dc5e5eb265de2c3e2c0acc5617",
   "minSdk": 19,
-  "changelog": "Corrige o painel local durante importacoes longas: a leitura das listas continua respondendo enquanto uma lista e atualizada (transacao nao exclusiva) e erros internos viram resposta 500.",
-  "published": "2026-12-16T20:49:35-03:00"
+  "changelog": "Corrige a classificacao de paises das listas: canais em 'Canais | ...' e filmes em 'Filmes | Nacionais' ficam Brasil mesmo quando a lista ja tem outros itens com pais; a marcacao de titulos brasileiros usa o indice certo e termina rapido; o indice de series e criado tambem em bancos atualizados; o painel local continua respondendo durante importacoes longas.",
+  "published": "2026-12-16T21:46:06-03:00"
 }
