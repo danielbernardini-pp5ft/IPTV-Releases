@@ -1,10 +1,10 @@
 {
-  "version": "2.4.6",
-  "versionCode": 21,
-  "url": "https://pousadavirtual.com.br/iptv/downloads/iptv-2.4.6.apk",
-  "size": 82454,
-  "sha256": "f2b7e885326e31ec6b15d982473a3d75660eaf170800e960ed5da0c981403fda",
+  "version": "2.5.0",
+  "versionCode": 23,
+  "url": "https://pousadavirtual.com.br/iptv/downloads/iptv-2.5.0.apk",
+  "size": 86550,
+  "sha256": "d1f114a1848bebfb378d61d6f815f0be809112f3a136a34a34cb8c95872ffaf0",
   "minSdk": 19,
-  "changelog": "Favoritos: durante a reproducao, a tecla Menu adiciona ou remove o canal dos favoritos e o leitor avisa; a tecla Info ou zero mostra a ajuda dos controles. Na lista de canais, Menu abre a acao certa de favoritos. A tela inicial mostra quantos favoritos existem e a lista de favoritos atualiza na hora.",
-  "published": "2026-12-16T22:18:42-03:00"
+  "changelog": "Canais ao vivo sem pausas: buffer local de alguns segundos e reconexao por tras quando o provedor encerra a conexao. Player: tecla 1 escolhe a faixa de audio e o idioma quando disponivel; tecla 2 tenta audio descricao; tecla Info ou zero mostra a ajuda. Limite: arquivos MKV nao informam faixas de audio no Android 4.4.",
+  "published": "2026-12-16T22:39:37-03:00"
 }

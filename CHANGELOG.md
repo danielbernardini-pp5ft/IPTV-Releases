@@ -1,5 +1,12 @@
 # Versoes publicadas
 
+## 2.5.0 (23)
+- Canais ao vivo sem pausas: relay local com buffer em memoria e reconexao
+  invisivel quando o provedor encerra a conexao.
+- Player: tecla 1 escolhe a faixa de audio e o idioma quando disponivel;
+  tecla 2 tenta audio descricao; tecla Info ou zero mostra a ajuda.
+- Limite: arquivos MKV nao informam faixas de audio no Android 4.4.
+
 ## 2.4.6 (21)
 - Favoritos: no player, Menu adiciona/remove o canal com aviso falado; na
   lista, Menu abre a acao certa; tela inicial fala a quantidade de favoritos.
