@@ -1,5 +1,20 @@
 # Versoes publicadas
 
+## 3.0.0 (31) — build corrigido (24/12/2026)
+- Versao para Amazon Fire TV Stick: controle remoto e VoiceView, sincronizacao
+  remota pela Pousada Virtual, atualizacao do APK pelo servidor/GitHub, listas
+  mais rapidas e relay mais estavel.
+- `Updater`: recuperacao segura de backup quando o arquivo de atualizacao fica
+  parcial/corrompido, validacao do APK restaurado e preservacao do backup.
+- `MainActivity`: horario gravado somente apos Activity ativa e dialogo exibido;
+  protecao contra callbacks duplicados e anuncio em Activity destruida.
+- Testes: suite local 82/82, operacional 79/80 (unica falha: HTTPS externo da
+  WebTV), acessibilidade 42/42, reproducao real de audio/video 16/16.
+- APK: 115.294 bytes, SHA-256
+  `65e36c1479fb243f9e58b1c0b463e1c7fce7e6f205ce5d6399b59bc6329e7cc9`.
+- Download: `https://pousadavirtual.com.br/iptv/downloads/iptv-3.0.0.apk` e
+  `https://github.com/danielbernardini-pp5ft/IPTV-Releases/releases/download/v3.0.0/iptv-3.0.0.apk`.
+
 ## 2.5.6 (29)
 - Canais ao vivo que travavam (ex.: BR | NATIONAL GEOGRAPHIC): o relay entrega
   o buffer ao player com 4 s de folga, cobrindo as quedas e reconexoes do
